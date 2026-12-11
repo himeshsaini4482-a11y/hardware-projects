@@ -1,0 +1,7 @@
+# FreeCAD backup files
+*.FCBak
+
+# Tooling & OS metadata
+.forge/
+.DS_Store
+Thumbs.db
