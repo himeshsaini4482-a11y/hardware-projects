@@ -1,0 +1,57 @@
+* Behavioural stand-ins for operating-point tests (NOT vendor models)
+* BQ7692003 (3.3 V REGOUT): ports = TSSOP-20 pin numbers 1..20, VSS = pin 3
+.subckt BQ76920_BEH p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19 p20
+* REGOUT 3.3 V LDO fed from REGSRC (datasheet VEXTLDO 3.3 V, dropout ~0.2 V)
+Breg nreg p3 V = min(3.3, max(V(p9,p3)-0.2, 0))
+Rreg nreg nreg2 0.5
+Vsense nreg2 p8 0
+* REGSRC supplies the REGOUT load current plus 120 uA quiescent
+Fsrc p9 p3 Vsense 1
+Iqsrc p9 p3 120u
+* BAT pin quiescent (NORMAL mode, ~40 uA)
+Ibat p10 p3 40u
+* CHG/DSG gate drivers ON: VFETON = min(12 V, REGSRC - 2 V) above VSS, 2 k output resistance
+Bdsg nd p3 V = min(12, max(V(p9,p3)-2, 0))
+Rdsg nd p1 2k
+Bchg nc p3 V = min(12, max(V(p9,p3)-2, 0))
+Rchg nc p2 2k
+* TS1 internal 10 k bias to REGOUT (RTS 9.7-10.3 k)
+Rts p8 p6 10k
+* high-impedance inputs
+Rsda p4 p3 10Meg
+Rscl p5 p3 10Meg
+Rcap p7 p3 10Meg
+Rnc p11 p3 1G
+Rvc5 p12 p3 100Meg
+Rvc4 p13 p3 100Meg
+Rvc3 p14 p3 100Meg
+Rvc2 p15 p3 100Meg
+Rvc1 p16 p3 100Meg
+Rvc0 p17 p3 100Meg
+Rsrp p18 p3 100Meg
+Rsrn p19 p3 100Meg
+Ralert p20 p3 10Meg
+.ends BQ76920_BEH
+
+* STM32G030F6P6 TSSOP-20 stand-in: VDD pin 4, VSS pin 5; 8.5 mA = record's worst-case V1 budget (11.4 mA) less LEDs, pull-ups and AFE; LED and TX pins driven high
+.subckt STM32G030_BEH p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19 p20
+Rvdd p4 p5 388
+Rnrst p4 p6 40k
+Rled1 p4 p11 25
+Rled2 p4 p12 25
+Rled3 p4 p13 25
+Rtx p4 p9 25
+R1 p1 p5 10Meg
+R2 p2 p5 10Meg
+R3 p3 p5 10Meg
+R7 p7 p5 10Meg
+R8 p8 p5 10Meg
+R10 p10 p5 10Meg
+R14 p14 p5 10Meg
+R15 p15 p5 10Meg
+R16 p16 p5 10Meg
+R17 p17 p5 10Meg
+R18 p18 p5 10Meg
+R19 p19 p5 10Meg
+R20 p20 p5 10Meg
+.ends STM32G030_BEH

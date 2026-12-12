@@ -1,0 +1,35 @@
+Item,Qty,Designators,Value,Footprint,Manufacturer,MPN,LCSC,Mount,Description
+1,9,"C1, C2, C3, C4, C10, C11, C12, C13, C16",100nF 50V X7R,C_0603_1608Metric,Samsung Electro-Mechanics,CL10B104KB8NNNC,C1591,SMD,Unpolarized capacitor
+2,1,C6,10uF 25V X5R,C_0805_2012Metric,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,SMD,Unpolarized capacitor
+3,1,C7,1uF 25V X7R,C_0603_1608Metric,Samsung Electro-Mechanics,CL10B105KA8NNNC,,SMD,Unpolarized capacitor
+4,1,C8,1uF 16V X7R,C_0603_1608Metric,Samsung Electro-Mechanics,CL10B105KO8NNNC,,SMD,Unpolarized capacitor
+5,1,C9,4.7uF 10V X5R,C_0603_1608Metric,Samsung Electro-Mechanics,CL10A475KP8NNNC,,SMD,Unpolarized capacitor
+6,1,C15,4.7nF 50V,C_0603_1608Metric,Samsung Electro-Mechanics,CL10B472KB8NNNC,,SMD,Unpolarized capacitor
+7,1,D1,SMBJ15A,D_SMB,Littelfuse,SMBJ15A,,SMD,Zener diode
+8,1,D2,GREEN OK,LED_0603_1608Metric,Kingbright,APT1608SGC,,SMD,Light emitting diode
+9,1,D3,YELLOW CHG,LED_0603_1608Metric,Kingbright,APT1608SYCK,,SMD,Light emitting diode
+10,1,D4,RED FAULT,LED_0603_1608Metric,Kingbright,APT1608EC,,SMD,Light emitting diode
+11,1,F1,20A MINI blade,Fuseholder_Blade_Mini_Keystone_3568,Keystone Electronics,3568,,THT,Fuse
+12,1,J1,BATTERY XT60,AMASS_XT60-M_1x02_P7.20mm_Vertical,AMASS,XT60PB-M,,THT,"Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+13,1,J2,BALANCE XH-4,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST,B4B-XH-A(LF)(SN),,THT,"Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+14,1,J3,LOAD XT60,AMASS_XT60-F_1x02_P7.20mm_Vertical,AMASS,XT60PB-F,,THT,"Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+15,1,J4,CHARGER XT30,AMASS_XT30UPB-F_1x02_P5.0mm_Vertical,AMASS,XT30PB-F,,THT,"Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+16,1,J5,PACK NTC 103AT,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,JST,B2B-PH-K-S(LF)(SN),,THT,"Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+17,1,J6,SWD,PinHeader_1x05_P2.54mm_Vertical,Wurth Elektronik,61300511121,,THT,"Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+18,1,J7,UART,PinHeader_1x03_P2.54mm_Vertical,Wurth Elektronik,61300311121,,THT,"Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+19,1,Q1,CSD18540Q5B DSG,VSONP-8-1EP_5x6_P1.27mm,Texas Instruments,CSD18540Q5B,,SMD,"N-MOSFET transistor, source/gate/drain"
+20,1,Q2,CSD18540Q5B CHG,VSONP-8-1EP_5x6_P1.27mm,Texas Instruments,CSD18540Q5B,,SMD,"N-MOSFET transistor, source/gate/drain"
+21,1,R1,2m 1% 5W,R_2512_6332Metric,Bourns,CSS2H-2512K-2L00F,,SMD,Resistor
+22,7,"R2, R3, R4, R5, R6, R14, R15",100,R_0603_1608Metric,Yageo,RC0603FR-07100RL,,SMD,Resistor
+23,1,R7,10,R_0603_1608Metric,Yageo,RC0603FR-0710RL,,SMD,Resistor
+24,1,R8,100k 1%,R_0603_1608Metric,Yageo,RC0603FR-07100KL,,SMD,Resistor
+25,6,"R9, R10, R12, R23, R24, R25",1k,R_0603_1608Metric,Yageo,RC0603FR-071KL,,SMD,Resistor
+26,3,"R11, R13, R16",1M,R_0603_1608Metric,Yageo,RC0603FR-071ML,,SMD,Resistor
+27,3,"R17, R18, R26",10k,R_0603_1608Metric,Yageo,RC0603FR-0710KL,,SMD,Resistor
+28,1,R19,10k 1%,R_0603_1608Metric,Yageo,RC0603FR-0710KL,,SMD,Resistor
+29,3,"R20, R21, R22",1.5k,R_0603_1608Metric,Yageo,RC0603FR-071K5L,,SMD,Resistor
+30,1,RT1,NCP18XH103F03RB,R_0603_1608Metric,Murata,NCP18XH103F03RB,,SMD,"Temperature dependent resistor, negative temperature coefficient"
+31,1,SW1,BOOT,SW_SPST_TL3342,E-Switch,TL3342F160QG,,SMD,"Push button switch, generic, two pins"
+32,1,SW2,STATUS,SW_SPST_TL3342,E-Switch,TL3342F160QG,,SMD,"Push button switch, generic, two pins"
+33,1,U1,BQ7692003PWR,TSSOP-20_4.4x6.5mm_P0.65mm,Texas Instruments,BQ7692003PWR,,SMD,"Lithium battery monitor, 3-5 cells, integrated balancing, I2C interface, TSSOP-20"
+34,1,U2,STM32G030F6P6,TSSOP-20_4.4x6.5mm_P0.65mm,STMicroelectronics,STM32G030F6P6,,SMD,"STMicroelectronics Arm Cortex-M0+ MCU, 32KB flash, 8KB RAM, 64 MHz, 2.0-3.6V, 17 GPIO, TSSOP20"

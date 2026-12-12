@@ -5,3 +5,11 @@
 .forge/
 .DS_Store
 Thumbs.db
+
+# KiCad lock, cache, backup and per-user files
+*.lck
+fp-info-cache
+*.kicad_prl
+*-backups/
+_autosave-*
+\#auto_saved_files#
