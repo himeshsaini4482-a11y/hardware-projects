@@ -13,3 +13,8 @@ fp-info-cache
 *-backups/
 _autosave-*
 \#auto_saved_files#
+
+# colcon build output (Gazebo plugin workspaces)
+**/*_ws/build/
+**/*_ws/install/
+**/*_ws/log/
