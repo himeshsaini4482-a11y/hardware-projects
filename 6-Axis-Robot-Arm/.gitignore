@@ -1,0 +1,4 @@
+# FreeCAD backup and autosave files
+*.FCBak
+*.FCStd1
+*.FCStd[0-9]
