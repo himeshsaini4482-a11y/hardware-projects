@@ -1,0 +1,289 @@
+{
+  "has_scipy": true,
+  "links": {
+    "base_link": {
+      "origin_world_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parts": [
+        "Baseplate",
+        "J1BearingCollar",
+        "J1Bearing",
+        "BaseMountScrew_1",
+        "BaseMountScrew_2",
+        "BaseMountScrew_3",
+        "BaseMountScrew_4",
+        "CollarScrew_1",
+        "CollarScrew_2",
+        "CollarScrew_3",
+        "CollarScrew_4",
+        "CollarScrew_5",
+        "CollarScrew_6"
+      ],
+      "mass_kg": 1.311915,
+      "com_m": [
+        0.0,
+        0.0,
+        0.011667
+      ],
+      "inertia": {
+        "ixx": 0.002146176,
+        "iyy": 0.002146176,
+        "izz": 0.004124002,
+        "ixy": 0.0,
+        "ixz": 0.0,
+        "iyz": 0.0
+      },
+      "visual_tris": 9076,
+      "collision_type": "convex_hull",
+      "collision_tris": 420
+    },
+    "j1_link": {
+      "origin_world_mm": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "parts": [
+        "WaistTurret",
+        "ShoulderMotorHousing",
+        "J2ActuatorCartridge",
+        "ShoulderCapScrew_1",
+        "ShoulderCapScrew_2",
+        "ShoulderCapScrew_3",
+        "ShoulderCapScrew_4"
+      ],
+      "mass_kg": 1.169579,
+      "com_m": [
+        -0.000482,
+        -0.018469,
+        0.067533
+      ],
+      "inertia": {
+        "ixx": 0.002435007,
+        "iyy": 0.001621564,
+        "izz": 0.001511407,
+        "ixy": 1.0405e-05,
+        "ixz": -1.6638e-05,
+        "iyz": 0.000614939
+      },
+      "visual_tris": 5832,
+      "collision_type": "convex_hull",
+      "collision_tris": 438
+    },
+    "j2_link": {
+      "origin_world_mm": [
+        0.0,
+        0.0,
+        112.0
+      ],
+      "parts": [
+        "LowerArm",
+        "ShoulderPivotShaft"
+      ],
+      "mass_kg": 0.841267,
+      "com_m": [
+        -0.016687,
+        0.0,
+        0.062637
+      ],
+      "inertia": {
+        "ixx": 0.003217664,
+        "iyy": 0.003244307,
+        "izz": 0.00056673,
+        "ixy": 0.0,
+        "ixz": 0.000761855,
+        "iyz": -0.0
+      },
+      "visual_tris": 2380,
+      "collision_type": "convex_hull",
+      "collision_tris": 228
+    },
+    "j3_link": {
+      "origin_world_mm": [
+        -46.58742811845373,
+        0.0,
+        285.86664873203233
+      ],
+      "parts": [
+        "ElbowHarmonicHousing",
+        "J3HarmonicCartridge",
+        "Forearm",
+        "ElbowFlangeScrew_1",
+        "ElbowFlangeScrew_2",
+        "ElbowFlangeScrew_3",
+        "ElbowFlangeScrew_4",
+        "ElbowFlangeScrew_5",
+        "ElbowFlangeScrew_6",
+        "ElbowFlangeScrew_7",
+        "ElbowFlangeScrew_8"
+      ],
+      "mass_kg": 0.657059,
+      "com_m": [
+        0.017555,
+        0.0,
+        0.0
+      ],
+      "inertia": {
+        "ixx": 0.000217358,
+        "iyy": 0.000571379,
+        "izz": 0.000598614,
+        "ixy": 1e-09,
+        "ixz": 0.0,
+        "iyz": -0.0
+      },
+      "visual_tris": 8876,
+      "collision_type": "convex_hull",
+      "collision_tris": 404
+    },
+    "j4_link": {
+      "origin_world_mm": [
+        47.41257188154627,
+        0.0,
+        285.86664873203233
+      ],
+      "parts": [
+        "WristYokeJ4"
+      ],
+      "mass_kg": 0.162193,
+      "com_m": [
+        0.02167,
+        -0.0,
+        -0.0
+      ],
+      "inertia": {
+        "ixx": 3.5175e-05,
+        "iyy": 8.985e-05,
+        "izz": 9.9914e-05,
+        "ixy": -0.0,
+        "ixz": -0.0,
+        "iyz": -0.0
+      },
+      "visual_tris": 922,
+      "collision_type": "convex_hull",
+      "collision_tris": 308
+    },
+    "j5_link": {
+      "origin_world_mm": [
+        113.41257188154627,
+        0.0,
+        285.86664873203233
+      ],
+      "parts": [
+        "WristPitchJ5"
+      ],
+      "mass_kg": 0.108183,
+      "com_m": [
+        0.01217,
+        -0.0,
+        0.0
+      ],
+      "inertia": {
+        "ixx": 1.6284e-05,
+        "iyy": 3.008e-05,
+        "izz": 3.0815e-05,
+        "ixy": 0.0,
+        "ixz": -0.0,
+        "iyz": -0.0
+      },
+      "visual_tris": 734,
+      "collision_type": "convex_hull",
+      "collision_tris": 316
+    },
+    "j6_link": {
+      "origin_world_mm": [
+        165.41257188154628,
+        0.0,
+        285.86664873203233
+      ],
+      "parts": [
+        "ToolFlangeJ6",
+        "GripperBody",
+        "ToolFlangeScrew_1",
+        "ToolFlangeScrew_2",
+        "ToolFlangeScrew_3",
+        "ToolFlangeScrew_4"
+      ],
+      "mass_kg": 0.217085,
+      "com_m": [
+        0.008178,
+        -0.0,
+        -0.0
+      ],
+      "inertia": {
+        "ixx": 6.511e-05,
+        "iyy": 6.3987e-05,
+        "izz": 8.239e-05,
+        "ixy": 0.0,
+        "ixz": 0.0,
+        "iyz": 0.0
+      },
+      "visual_tris": 5160,
+      "collision_type": "convex_hull",
+      "collision_tris": 296
+    },
+    "gripper_left_link": {
+      "origin_world_mm": [
+        197.91257188154628,
+        0.0,
+        285.86664873203233
+      ],
+      "parts": [
+        "GripperFingerL",
+        "GripPadL",
+        "GripperFingerScrew_1",
+        "GripperFingerScrew_2"
+      ],
+      "mass_kg": 0.016889,
+      "com_m": [
+        0.014813,
+        0.017849,
+        -0.0
+      ],
+      "inertia": {
+        "ixx": 5.87e-07,
+        "iyy": 2.07e-06,
+        "izz": 1.781e-06,
+        "ixy": 2e-08,
+        "ixz": 0.0,
+        "iyz": 0.0
+      },
+      "visual_tris": 1672,
+      "collision_type": "convex_hull",
+      "collision_tris": 176
+    },
+    "gripper_right_link": {
+      "origin_world_mm": [
+        197.91257188154628,
+        0.0,
+        285.86664873203233
+      ],
+      "parts": [
+        "GripperFingerR",
+        "GripPadR",
+        "GripperFingerScrew_3",
+        "GripperFingerScrew_4"
+      ],
+      "mass_kg": 0.016889,
+      "com_m": [
+        0.014813,
+        -0.017849,
+        -0.0
+      ],
+      "inertia": {
+        "ixx": 5.87e-07,
+        "iyy": 2.07e-06,
+        "izz": 1.781e-06,
+        "ixy": -2e-08,
+        "ixz": -0.0,
+        "iyz": 0.0
+      },
+      "visual_tris": 1672,
+      "collision_type": "convex_hull",
+      "collision_tris": 176
+    }
+  },
+  "total_mass_kg": 4.50106
+}

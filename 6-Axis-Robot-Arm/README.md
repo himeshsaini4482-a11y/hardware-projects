@@ -71,7 +71,8 @@ A CNC-machined 6-DOF articulated benchtop robot arm assembly in FreeCAD (`458.5 
 ├── RobotArm_front.png  # Front elevation assembly render
 ├── STATUS.md           # Full engineering ledger, check log, and open validation items
 ├── FORGE.md            # Project engineering notes & FEA gotchas
-└── .gitignore          # Ignores FreeCAD backup files (*.FCBak, *.FCStd1, *.FCStd[0-9])
+├── .gitignore          # Ignores FreeCAD backup files (*.FCBak, *.FCStd1, *.FCStd[0-9])
+└── sim_forge_twin/     # Verified URDF & Gazebo Jetty (SDF 1.11) digital twin, PID controllers, meshes, and demo media
 ```
 
 Inside `RobotArm.FCStd`:
@@ -83,6 +84,16 @@ Inside `RobotArm.FCStd`:
 1. Open `RobotArm.FCStd` in **FreeCAD 1.1+** (or inspect `RobotArm.step` in any CAD tool).
 2. Edit key dimensions in the `Params` spreadsheet and recompute (`Ctrl+R`) to update dependent link coordinates and features.
 3. Keep `J2SweepAssembly` excluded when exporting `RobotArm.step` or `RobotArm.stl` so `WaistTurret001` and `LowerArm001` links are not duplicated alongside the base bodies.
+
+## URDF & Gazebo Jetty Digital Twin (`sim_forge_twin/`)
+
+A verified simulation twin generated directly from `RobotArm.FCStd` (49 physical parts, excluding `J2SweepAssembly` links) lives in [sim_forge_twin/](sim_forge_twin/README.md):
+
+- **Models & World:** Full 9-link [URDF](sim_forge_twin/urdf/robot_arm.urdf), Gazebo Jetty **SDF 1.11** [model](sim_forge_twin/sdf/robot_arm.sdf), and DART physics [world](sim_forge_twin/sdf/robot_arm_world.sdf) with exact CAD inertials and per-link visual/convex-hull collision STL meshes (`meshes/visual/`, `meshes/collision/`).
+- **PID Controllers:** All 8 joints (`joint_1`–`joint_6`, `gripper_left_joint`, `gripper_right_joint`) are driven by `gz-sim-joint-position-controller-system` plugins on `/robot_arm/<joint>/cmd_pos`, alongside a `ros2_control` stub in [config/controllers.yaml](sim_forge_twin/config/controllers.yaml).
+- **Demo Media & Captures:** Joint sweep demo in [gazebo_arm_demo.gif](sim_forge_twin/gazebo_arm_demo.gif) and [gazebo_arm_demo.mp4](sim_forge_twin/gazebo_arm_demo.mp4), plus PID-held and passive drop verification screenshots (`gazebo_iso_held.png`, `gazebo_side_held.png`, `gazebo_iso.png`, `gazebo_side.png`).
+
+![Gazebo Jetty Joint Sweep Demo](sim_forge_twin/gazebo_arm_demo.gif)
 
 ## Open Validation & Limitations (`STATUS.md`)
 
