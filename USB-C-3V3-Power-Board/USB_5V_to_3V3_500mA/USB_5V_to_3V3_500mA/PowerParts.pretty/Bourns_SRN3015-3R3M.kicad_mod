@@ -1,0 +1,114 @@
+(footprint "Bourns_SRN3015-3R3M"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Bourns SRN3015 3.3 uH power inductor; body 3.0 x 3.0 mm, 1.2 mm max; datasheet land pattern.")
+	(tags "Bourns SRN3015 3.3uH inductor")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(layer "F.SilkS")
+		(uuid "59d03b48-272b-4b31-a721-57a4bf8d4bc6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Bourns_SRN3015-3R3M"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "7cbaec79-6d7d-4045-9b30-700a67749a87")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9edc543e-a18f-42ea-900b-2f4e3d569a24")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63f29c90-69c9-415a-8d13-28a3f9072926")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.75 -1.75)
+		(end 1.75 1.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "27a0c2f1-6147-4df0-8b22-0b8ea5273d32")
+	)
+	(fp_poly
+		(pts
+			(xy -0.75 -1.5) (xy 1.5 -1.5) (xy 1.5 1.5) (xy -1.5 1.5) (xy -1.5 -0.75)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "40e60678-bd83-4687-8d96-d4a657ffbf74")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(layer "F.Fab")
+		(uuid "77655640-3da5-4b61-9c53-1af7b58154a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.9 0)
+		(size 0.9 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4cc51a7e-3950-4b37-9d7e-cf71a9e5e283")
+	)
+	(pad "2" smd rect
+		(at 0.9 0)
+		(size 0.9 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d9eff14d-034d-461f-8bf1-b198e06e69b2")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Bourns_SRN3015-3R3M_envelope.step"
+		(offset
+			(xyz 0 0 0.6)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

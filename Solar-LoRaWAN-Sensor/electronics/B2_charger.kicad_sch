@@ -1,0 +1,1754 @@
+(kicad_sch
+	(version 20260306)
+	(generator "forge")
+	(generator_version "10.0")
+	(uuid "09e615ff-cc99-4ecd-973d-478de42964ac")
+	(paper "A4")
+	(title_block
+		(title "B2_charger")
+		(date "2026-12-08")
+	)
+	(lib_symbols
+		(symbol "Battery_Management:BQ24074RGT"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -8.89 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "BQ24074RGT"
+				(at 16.51 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
+				(at 7.62 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/bq24074.pdf"
+				(at 7.62 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "USB Charger"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "VQFN*1EP*3x3mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BQ24074RGT_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "BQ24074RGT_1_1"
+				(pin passive line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "TS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "BAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "BAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "~{CE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "EN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 0 0)
+					(length 2.54)
+					(name "EN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 -7.62 180)
+					(length 2.54)
+					(name "~{PGOOD}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(name "~{CHG}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 12.7 10.16 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 10.16 180)
+					(length 2.54)
+					(hide yes)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -7.62 0)
+					(length 2.54)
+					(name "ILIM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "TMR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 10.16 0)
+					(length 2.54)
+					(name "ITERM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -10.16 0)
+					(length 2.54)
+					(name "ISET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(hide yes)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts (xy -2.032 0.762) (xy 2.032 0.762))
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts (xy -2.032 -0.762) (xy 2.032 -0.762))
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27))
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Battery_Management:BQ24074RGT")
+		(at 124.46 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68751214-7b6b-42bc-997b-cb3f0fdaacb4")
+		(property "Reference" "U6"
+			(at 115.57 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BQ24074RGTR"
+			(at 140.97 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
+			(at 132.08 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/bq24075.pdf"
+			(at 132.08 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB-Friendly Li-Ion Battery Charger and Power-Path Management, VQFN-16"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BQ24074RGTR"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9406eaa7-fade-4281-9bc0-92a1eecbd610")
+		)
+		(pin "2"
+			(uuid "8911e6aa-4c45-443c-bba4-e4b8264c622e")
+		)
+		(pin "3"
+			(uuid "53d55d06-c97c-4015-9302-f33d4f765e50")
+		)
+		(pin "4"
+			(uuid "377bd63f-8edf-42d2-9c7b-754a7c173257")
+		)
+		(pin "5"
+			(uuid "1329e225-ef84-4e67-a3de-73992a3c6226")
+		)
+		(pin "6"
+			(uuid "653f5377-5bd9-42e3-b7b6-f0eb0cb56539")
+		)
+		(pin "7"
+			(uuid "bf670f02-847c-4dd8-931e-7045b399535a")
+		)
+		(pin "8"
+			(uuid "fda64a64-8866-40b8-b5fd-707889bcf37f")
+		)
+		(pin "9"
+			(uuid "0edaba19-7430-403e-97ce-e38a4f1d132c")
+		)
+		(pin "10"
+			(uuid "5d61c314-6492-4cb5-8cd0-087f7285e243")
+		)
+		(pin "11"
+			(uuid "4061da90-cbbf-4647-8e6a-4d0fe6718b1d")
+		)
+		(pin "12"
+			(uuid "44453011-aa7d-46c3-a7bd-508d6eaddbcc")
+		)
+		(pin "13"
+			(uuid "4ae1deff-f669-400a-9d86-79cce2dffacb")
+		)
+		(pin "14"
+			(uuid "2092ef2d-9eb7-4001-aaff-1cf503d31fdb")
+		)
+		(pin "15"
+			(uuid "3e9a844a-f018-451a-b67e-37cca17fb7dd")
+		)
+		(pin "16"
+			(uuid "1b03fe23-aed0-43f2-ad71-467f9cad0033")
+		)
+		(pin "17"
+			(uuid "4a2b5af9-1bd9-4ef7-973e-486130e009e9")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/61be052a-a0a6-4677-8499-8e41c832becd"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 124.46 58.42 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92a3fcd5-c14a-4eca-97bb-769d02a08d45")
+		(property "Reference" "C6"
+			(at 123.825 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 25V X7R"
+			(at 123.825 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 123.4948 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 124.46 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc1d86f4-7ac8-4929-8f13-82ca90a0bff8")
+		)
+		(pin "2"
+			(uuid "f8b90b29-8c4a-42e4-be69-0cfda47805a5")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/61be052a-a0a6-4677-8499-8e41c832becd"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 166.37 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "254c8ea2-8dde-46db-a782-c1032de89e51")
+		(property "Reference" "C7"
+			(at 169.545 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF 25V X7R"
+			(at 175.895 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 170.18 84.1248 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 166.37 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9103ce0-7ecd-4684-ad91-e781be75f7e4")
+		)
+		(pin "2"
+			(uuid "45d2804b-f319-4c02-a5af-8b20a78cecca")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/61be052a-a0a6-4677-8499-8e41c832becd"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 148.59 52.07 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c151ccc-efc5-40cc-95e9-c414a3d93419")
+		(property "Reference" "C8"
+			(at 151.765 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF 25V X7R"
+			(at 158.115 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 152.4 51.1048 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 148.59 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac2b106e-4f30-496d-87e2-2996d96ea68a")
+		)
+		(pin "2"
+			(uuid "592192e0-dcf1-4f33-9f0b-6c9de2c5aafa")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/61be052a-a0a6-4677-8499-8e41c832becd"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "DO NOT ENERGIZE. Solar input stage, reverse blocking, fuse, ISET, TS and fail off CE are unimplemented. C values require bias and temperature verification."
+		(exclude_from_sim no)
+		(at 35.56 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b7391f2-57b1-45fd-9902-d897cc46612f")
+	)
+	(wire
+		(pts (xy 124.46 54.61) (xy 124.46 52.07))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6764411c-a972-413f-9343-e62517b046e9")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 124.46 52.07 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d293c97a-97a6-454d-a541-82ee671a3873")
+		(property "Reference" "#PWR01"
+			(at 124.46 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b7beef6-5d39-4ef9-a997-c6a26d163cac")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/61be052a-a0a6-4677-8499-8e41c832becd"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 170.18 85.09) (xy 172.72 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea5b768c-136a-41b6-a410-192ca4640f9a")
+	)
+	(wire
+		(pts (xy 172.72 85.09) (xy 172.72 87.63))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad9806a2-31cd-444a-a9a4-2dcf8a246b4a")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 172.72 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad6ce8e0-c921-469a-af9e-4c83421d82ac")
+		(property "Reference" "#PWR02"
+			(at 172.72 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 172.72 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d28da16e-ecb1-45f7-9e5c-e297a9ed3eaa")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/61be052a-a0a6-4677-8499-8e41c832becd"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 152.4 52.07) (xy 154.94 52.07))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1586f519-864f-4f02-b27e-c0a2482adb90")
+	)
+	(wire
+		(pts (xy 154.94 52.07) (xy 154.94 54.61))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d80590-f787-439e-bc8e-31f916c820f5")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 154.94 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "198cde73-596e-4a7a-bcde-3630796ea35a")
+		(property "Reference" "#PWR03"
+			(at 154.94 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 154.94 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6020051-475d-4692-a3ac-beff668b21a9")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/61be052a-a0a6-4677-8499-8e41c832becd"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 111.76 90.17) (xy 110.49 90.17))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a974361c-5c02-435a-8dd2-763ee2bc0931")
+	)
+	(wire
+		(pts (xy 110.49 90.17) (xy 110.49 88.9))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be1d625d-706e-4695-b95b-4177919880b5")
+	)
+	(wire
+		(pts (xy 110.49 87.63) (xy 111.76 87.63))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2108b1e9-91ce-4aca-a969-e4211a9f13f6")
+	)
+	(wire
+		(pts (xy 110.49 88.9) (xy 110.49 87.63))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6d0d971-7e49-41ca-9537-31593c030b9f")
+	)
+	(wire
+		(pts (xy 110.49 88.9) (xy 107.95 88.9))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d875ec17-29e7-48a8-ae96-1bbaa6727ad4")
+	)
+	(label "GND"
+		(at 107.95 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9fe6bd8c-43be-4b3e-8194-ef146154a9f5")
+	)
+	(wire
+		(pts (xy 124.46 102.87) (xy 124.46 105.41))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86c73b25-f2dc-4cdf-b27b-544326aaddfa")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 124.46 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9ffc1d6-30ee-4627-924e-4a795b9d8136")
+		(property "Reference" "#PWR04"
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f489e9b8-d095-4585-943e-3b6a7d4ed53f")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/61be052a-a0a6-4677-8499-8e41c832becd"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 111.76 82.55) (xy 109.22 82.55))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b34ef914-f56f-4b40-98fd-f21b6099e611")
+	)
+	(label "CE_FAIL_OFF_UNIMPLEMENTED"
+		(at 109.22 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "df21eb77-0e40-444c-ae9b-ffe51c989983")
+	)
+	(wire
+		(pts (xy 111.76 95.25) (xy 109.22 95.25))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d098104-f8d8-483c-8d68-447b94e121e5")
+	)
+	(label "ILIM_UNIMPLEMENTED"
+		(at 109.22 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e6c226f-8e2b-4efb-a9b3-f747c43a99dc")
+	)
+	(wire
+		(pts (xy 111.76 97.79) (xy 109.22 97.79))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "710d918d-cfb4-4742-946d-297da597cb53")
+	)
+	(label "ISET_UNIMPLEMENTED"
+		(at 109.22 97.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0707b542-438f-4891-bf04-dfc4788a8010")
+	)
+	(wire
+		(pts (xy 137.16 90.17) (xy 139.7 90.17))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e548beb7-4a8e-4bcc-b5e6-49dbc5531a10")
+	)
+	(label "TS_MONITOR_UNIMPLEMENTED"
+		(at 139.7 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb8c9a18-8e6c-42b3-8a83-a1b9015d86a8")
+	)
+	(wire
+		(pts (xy 162.56 85.09) (xy 160.02 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a7ea039-4989-4827-9d34-72f49a4ce880")
+	)
+	(wire
+		(pts (xy 160.02 85.09) (xy 137.16 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42b2d456-78d6-4b7c-a62e-3aefe2823f47")
+	)
+	(wire
+		(pts (xy 160.02 85.09) (xy 160.02 82.55))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0405fb2d-09c0-43b7-804f-0564cb668035")
+	)
+	(label "CELL_POS_PROTECTED_UNWIRED"
+		(at 160.02 82.55 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4570c83-0f9f-4c73-8460-52c9df2b62ca")
+	)
+	(wire
+		(pts (xy 124.46 72.39) (xy 124.46 63.5))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08a38c5f-9c2e-4212-9934-01c1bd46365b")
+	)
+	(wire
+		(pts (xy 124.46 63.5) (xy 124.46 62.23))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ba88d1f-98f6-4841-aef2-fbd9946a0248")
+	)
+	(wire
+		(pts (xy 124.46 63.5) (xy 121.92 63.5))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bed39632-3098-4efe-8019-2efbc14bbdc5")
+	)
+	(label "SOLAR_PROTECTED_INPUT_UNWIRED"
+		(at 121.92 63.5 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a80449c5-66c3-4d45-b15f-29cc9615a9e8")
+	)
+	(no_connect
+		(at 137.16 95.25)
+		(uuid "e1d36aec-d013-4ac2-8fb4-beaf9f6e8790")
+	)
+	(no_connect
+		(at 137.16 97.79)
+		(uuid "31bd850b-482b-4969-a879-2dcc0080506c")
+	)
+	(no_connect
+		(at 111.76 85.09)
+		(uuid "25bf04b9-a0a1-454b-9136-2c5782d0bb41")
+	)
+	(no_connect
+		(at 111.76 77.47)
+		(uuid "998cb226-f026-452c-90af-42b559321d85")
+	)
+	(junction
+		(at 110.49 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd7f70f9-0934-4855-9660-c381ec5bfa1f")
+	)
+	(junction
+		(at 124.46 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9eed1345-1da0-40a5-ab95-52af730a4791")
+	)
+	(junction
+		(at 160.02 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06b06343-8cf0-4e05-af72-c06498edc89e")
+	)
+	(wire
+		(pts (xy 144.78 52.07) (xy 138.43 52.07))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54e3c4cb-fd1e-4798-920b-b07db9f6435d")
+	)
+	(wire
+		(pts (xy 138.43 52.07) (xy 138.43 77.47))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecf7ca52-c6b6-4c43-b730-a4aeba432a8e")
+	)
+	(wire
+		(pts (xy 138.43 77.47) (xy 137.16 77.47))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60cea9a6-6335-42c7-bfa5-f41912a1c386")
+	)
+	(global_label "POWER_PATH_OUT"
+		(shape output)
+		(at 138.43 64.77 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9453d825-e53d-46dd-923a-027e9859584c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(text_box "PROVISIONAL - DO NOT ENERGIZE\nP2 input requires characterized voltage conditioning, reverse polarity and reverse current protection before IN. CE, TS, ILIM and ISET are not implemented. EN1 and EN2 low select USB100. BAT and OUT are not independent sources: OUT may be powered from BAT. TI BQ24074 Rev N pp 8-9. Fail-off interruption must survive CE pull-down short."
+		(exclude_from_sim no)
+		(at 180.34 35.56 0)
+		(size 95.25 41.91)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "9d95b1ac-d110-4ef5-b361-da0d2f803be0")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,2 @@
+# On Raspberry Pi OS Bookworm, install python3-picamera2 and python3-opencv via apt.
+pyserial>=3.5

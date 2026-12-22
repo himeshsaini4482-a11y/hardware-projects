@@ -1,0 +1,997 @@
+(kicad_sch
+	(version 20260306)
+	(generator "forge")
+	(generator_version "10.0")
+	(uuid "57fe6df1-8970-4131-8694-151702612b36")
+	(paper "A4")
+	(title_block
+		(title "P1 ESP32-C3 dual motor controller")
+		(date "2026-12-01")
+	)
+	(lib_symbols)
+	(text_box "B1 Protected 2S battery entry and power switching\nExternal protected battery connector and switching; source-end fuse still unqualified.\npower in, 7000 mA\nP28 Input reverse-polarity P-channel MOSFET (Si7139DP-T1-GE3)"
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(size 55.88 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d6314aab-b753-4c48-ad8f-070824b759a1")
+	)
+	(text_box "B2 6 V buck-boost motor power regulator\nTPS55288-based stage; 5.3 A output is an unverified design target, not an established capability.\nV1 5 V, 6480 mA\nP24 Motor supply buck-boost controller (TPS55288RPMR)"
+		(exclude_from_sim no)
+		(at 101.6 30.48 0)
+		(size 55.88 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b002d697-793a-4bb7-88ec-46a5782cd1a8")
+	)
+	(text_box "B3 3.3 V switching regulator\nProvide logic and radio supply; preliminary battery-current budget.\nV1 5 V, 520 mA\nP23 3.3 V synchronous buck regulator (TPS62130RGTR)"
+		(exclude_from_sim no)
+		(at 101.6 60.96 0)
+		(size 55.88 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b086c342-fb5e-47db-9ee9-b7dde5b1f088")
+	)
+	(text_box "B4 ESP32-C3-MINI-1 controller and programming\nController, wireless antenna and programming/debug access.\nV3 3.3 V, 630 mA\nP21 ESP32-C3 module (ESP32-C3-MINI-1-N4X)\nP27 Independent motor-control watchdog (TPS3431SDRBR)"
+		(exclude_from_sim no)
+		(at 177.8 30.48 0)
+		(size 55.88 25.4)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a3eeb0c6-fb33-4f3c-a9ab-7f98eb08c04d")
+	)
+	(text_box "B5 Dual H-bridge driver and motor outputs\nBidirectional motor drive, 4.05 A conservative simultaneous motor and ancillary peak load.\nV2 6 V, 4050 mA\nP22 Dual brushed motor H-bridge (DRV8411PWPR)\nP26 Motor rail window voltage detector (TPS3700DDCR)"
+		(exclude_from_sim no)
+		(at 177.8 63.5 0)
+		(size 55.88 25.4)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "851fc323-22e4-4b79-836f-41aaec06b50b")
+	)
+	(text_box "B6 Battery input connector\nRemovable protected 2S pack; cable and source protection still to qualify.\nV1 5 V, 0 mA"
+		(exclude_from_sim no)
+		(at 177.8 96.52 0)
+		(size 55.88 20.32)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "afe421da-c3fc-46e5-a99c-5d6b7683aa56")
+	)
+	(text_box "B7 USB programming connector\nProgramming/debug access; simultaneous-source isolation not yet designed.\nV3 3.3 V, 0 mA\nP37 USB data ESD suppressor (TPD2EUSB30ADRTR)\nP38 USB data isolation switch (TS3USB221RSER)\nP39 USB VBUS ESD suppressor (TPD1E10B06DYAR)\nP40 USB switch brownout supervisor (TPS3840PH30DBVR)"
+		(exclude_from_sim no)
+		(at 177.8 124.46 0)
+		(size 55.88 30.48)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8daec41b-7c95-49ba-aca2-8680f3d55c0d")
+	)
+	(text_box "B8 Motor output connectors\nTwo motor outputs; motor currents are included in B5.\nV2 6 V, 0 mA"
+		(exclude_from_sim no)
+		(at 177.8 162.56 0)
+		(size 55.88 20.32)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "144e7bf9-82ca-42c9-af7b-1e069f6595b6")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 101.6 40.64))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f3baead7-7bcc-4c04-9c0a-d6cf118a275c")
+	)
+	(text "V1 5 V"
+		(exclude_from_sim no)
+		(at 91.44 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2030e5b4-f99f-4b40-8361-0e995efd7fc9")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 101.6 71.12))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "883ba22e-30dd-4aa8-a2bc-1c1badfef5e9")
+	)
+	(text "V1 5 V"
+		(exclude_from_sim no)
+		(at 91.44 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "793907f2-81e4-49aa-a83b-fa9ef1867cf1")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 177.8 106.68))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ae563d9d-9567-4086-97d8-fab44866d04c")
+	)
+	(text "V1 5 V"
+		(exclude_from_sim no)
+		(at 129.54 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67cf6454-6f8f-4189-8ac3-208425ae6ccb")
+	)
+	(polyline
+		(pts (xy 157.48 40.64) (xy 177.8 73.66))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a6df370f-97fb-4a1f-a9bf-c196615ee7b1")
+	)
+	(text "V2 6 V"
+		(exclude_from_sim no)
+		(at 167.64 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8233f5c9-4e51-4123-9856-8ada1bdc0e70")
+	)
+	(polyline
+		(pts (xy 157.48 40.64) (xy 177.8 172.72))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c20a9d14-c7a3-444f-b8c1-0a783c16192f")
+	)
+	(text "V2 6 V"
+		(exclude_from_sim no)
+		(at 167.64 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0a479f5-1143-40c4-b676-55f94ef02623")
+	)
+	(polyline
+		(pts (xy 157.48 71.12) (xy 177.8 40.64))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6a82305e-a71a-4e06-946f-7499a1658940")
+	)
+	(text "V3 3.3 V"
+		(exclude_from_sim no)
+		(at 167.64 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "26a6fa33-4d1b-40ff-8b1a-819cc8e94579")
+	)
+	(polyline
+		(pts (xy 157.48 71.12) (xy 177.8 134.62))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bf649945-a6a9-43f4-874b-f09c5a00710a")
+	)
+	(text "V3 3.3 V"
+		(exclude_from_sim no)
+		(at 167.64 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "38efcc04-929a-42a7-b91d-ba40efaf149e")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 101.6 40.64))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7cf9fc3a-5bc6-4691-9f1c-fea0e063bace")
+	)
+	(text "Protected 2S supply, 5 V cutoff screening corner"
+		(exclude_from_sim no)
+		(at 91.44 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cceb69e8-878a-4401-ad2e-a035a70e3b97")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 101.6 71.12))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "09b644b6-2660-4b67-a44f-47a641ef09c0")
+	)
+	(text "Protected 2S supply"
+		(exclude_from_sim no)
+		(at 91.44 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11fa6bde-5aa2-4bd8-b213-c85e0adc6bf6")
+	)
+	(polyline
+		(pts (xy 233.68 40.64) (xy 177.8 73.66))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b1535303-47ea-4b5d-8cb6-553a5fccb517")
+	)
+	(text "Two motor-control channels and safe disable"
+		(exclude_from_sim no)
+		(at 205.74 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36c3c623-8240-4748-b886-24e7bcf3bfa6")
+	)
+	(polyline
+		(pts (xy 233.68 73.66) (xy 177.8 172.72))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e0495ffa-3d10-4418-b21b-cdb0fbb8a1de")
+	)
+	(text "Two motor outputs"
+		(exclude_from_sim no)
+		(at 205.74 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cf4b3db-c5d1-40e8-a0f7-e84662d80dc6")
+	)
+	(polyline
+		(pts (xy 233.68 134.62) (xy 177.8 40.64))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "741c889f-bd59-4b4c-89cf-3c6708b2c150")
+	)
+	(text "USB programming and debug"
+		(exclude_from_sim no)
+		(at 205.74 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2156882b-1895-4d40-9232-0e350f774cb5")
+	)
+	(table
+		(column_count 5)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 12.7 10.16 12.7 17.78 20.32)
+		(row_heights 5.08 5.08 5.08 5.08)
+		(uuid "c11df6bc-a191-4f00-a954-e588b0951f00")
+		(cells
+			(table_cell "Rail"
+				(exclude_from_sim no)
+				(at 187.96 195.58 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5c7f9c31-3c17-41c7-af49-c8456354cbf0")
+			)
+			(table_cell "V"
+				(exclude_from_sim no)
+				(at 200.66 195.58 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "140c29ad-ffc9-43bc-8723-e78e8c93bb84")
+			)
+			(table_cell "From"
+				(exclude_from_sim no)
+				(at 210.82 195.58 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "78dee8bb-a0ec-41ef-85f7-8a05cbfcf4ed")
+			)
+			(table_cell "Load mA"
+				(exclude_from_sim no)
+				(at 223.52 195.58 0)
+				(size 17.78 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f59e64a6-55b0-4ad3-a425-0e9957278255")
+			)
+			(table_cell "Can give mA"
+				(exclude_from_sim no)
+				(at 241.3 195.58 0)
+				(size 20.32 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "51621667-f5a5-4889-b021-9cff53dde0c9")
+			)
+			(table_cell "V1"
+				(exclude_from_sim no)
+				(at 187.96 200.66 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6a66980e-26da-4419-ac03-d920186a95b5")
+			)
+			(table_cell "5"
+				(exclude_from_sim no)
+				(at 200.66 200.66 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6f9e3309-1a1e-4a8c-b772-8d74121bc29a")
+			)
+			(table_cell "B1"
+				(exclude_from_sim no)
+				(at 210.82 200.66 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "7bdbcf8c-130b-41fb-bd61-9fb6d7017dba")
+			)
+			(table_cell "7000"
+				(exclude_from_sim no)
+				(at 223.52 200.66 0)
+				(size 17.78 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "4e34dfb4-46f2-4c6f-a6a9-c13b37458178")
+			)
+			(table_cell "10000"
+				(exclude_from_sim no)
+				(at 241.3 200.66 0)
+				(size 20.32 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "eded666b-7bca-47a1-bd01-dd9e31311cc3")
+			)
+			(table_cell "V2"
+				(exclude_from_sim no)
+				(at 187.96 205.74 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "20f6eb9a-aa39-4de8-83f4-62d2c3a3d04c")
+			)
+			(table_cell "6"
+				(exclude_from_sim no)
+				(at 200.66 205.74 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "3d82e145-11f5-44cc-b9bf-904253899376")
+			)
+			(table_cell "B2"
+				(exclude_from_sim no)
+				(at 210.82 205.74 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "d971710c-9885-4168-b141-0782925f5d76")
+			)
+			(table_cell "4050"
+				(exclude_from_sim no)
+				(at 223.52 205.74 0)
+				(size 17.78 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "4e54bc7a-d039-4bf6-ba9b-eb24fa076637")
+			)
+			(table_cell "5300"
+				(exclude_from_sim no)
+				(at 241.3 205.74 0)
+				(size 20.32 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6bad757a-0280-4461-88f1-04cfe866ef74")
+			)
+			(table_cell "V3"
+				(exclude_from_sim no)
+				(at 187.96 210.82 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5d5eada0-2da2-4743-bf94-d13ca0039514")
+			)
+			(table_cell "3.3"
+				(exclude_from_sim no)
+				(at 200.66 210.82 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f5280f55-8342-4159-8a1d-7f73bc75f199")
+			)
+			(table_cell "B3"
+				(exclude_from_sim no)
+				(at 210.82 210.82 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f106213c-a399-4b49-b266-df6eafd54aee")
+			)
+			(table_cell "630"
+				(exclude_from_sim no)
+				(at 223.52 210.82 0)
+				(size 17.78 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2e2a3f6d-0ac7-4295-ac26-b6d49f3c810f")
+			)
+			(table_cell "2400"
+				(exclude_from_sim no)
+				(at 241.3 210.82 0)
+				(size 20.32 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "0217f986-a601-4d87-9392-7b46d913d831")
+			)
+		)
+	)
+	(text "P1 ESP32-C3 dual motor controller: block diagram (Forge's concept drawing; each circuit is drawn in its block's region)"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6173dc4f-ca31-4329-ac67-7692227a9f74")
+	)
+	(sheet
+		(at 165.1 17.78)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6f74eb60-ec24-4112-b8e5-7160c5009d82")
+		(property "Sheetname" "logic_power"
+			(at 165.1 17.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "logic_power.kicad_sch"
+			(at 165.1 38.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32-c3-dual-motor-controller"
+				(path "/57fe6df1-8970-4131-8694-151702612b36"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.82 17.78)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2ae77b44-0240-4863-987c-eebffcb07bbe")
+		(property "Sheetname" "esp32_control"
+			(at 210.82 17.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32_control.kicad_sch"
+			(at 210.82 38.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32-c3-dual-motor-controller"
+				(path "/57fe6df1-8970-4131-8694-151702612b36"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 27.94)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "07d91545-3a0a-42c3-acc8-a90aad140e8f")
+		(property "Sheetname" "usb_interface"
+			(at 17.78 27.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_interface.kicad_sch"
+			(at 17.78 48.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32-c3-dual-motor-controller"
+				(path "/57fe6df1-8970-4131-8694-151702612b36"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 58.42)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bc105ad3-4b8d-4533-8495-a2642b9f2284")
+		(property "Sheetname" "motor_outputs"
+			(at 17.78 57.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motor_outputs.kicad_sch"
+			(at 17.78 79.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "esp32-c3-dual-motor-controller"
+				(path "/57fe6df1-8970-4131-8694-151702612b36"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

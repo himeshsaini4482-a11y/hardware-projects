@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PowerParts") (type "KiCad") (uri "${KIPRJMOD}/USB_5V_to_3V3_500mA/PowerParts.pretty") (options "") (descr "Project-specific footprints for USB 5V to 3V3 power board"))
+)

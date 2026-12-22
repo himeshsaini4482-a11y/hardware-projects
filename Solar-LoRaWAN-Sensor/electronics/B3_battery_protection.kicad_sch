@@ -1,0 +1,1539 @@
+(kicad_sch
+	(version 20260306)
+	(generator "forge")
+	(generator_version "10.0")
+	(uuid "836f9a9d-d740-412f-ad0e-ac724fab7444")
+	(paper "A4")
+	(title_block
+		(title "B3_battery_protection")
+		(date "2026-12-08")
+	)
+	(lib_symbols
+		(symbol "Battery_Management:BQ297xy"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -6.35 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BQ297xy"
+				(at 5.08 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:WSON-6_1.5x1.5mm_P0.5mm"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/bq2970.pdf"
+				(at -6.35 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Voltage and Current Protection for Single-Cell Li-Ion and Li-Polymer Batteries"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "protection Li-Ion Li-Pol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "WSON*1.5x1.5mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BQ297xy_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "BQ297xy_1_1"
+				(pin no_connect line
+					(at 7.62 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "Cout"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "Dout"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "BAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts (xy -2.032 0.762) (xy 2.032 0.762))
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts (xy -2.032 -0.762) (xy 2.032 -0.762))
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "PROVISIONAL: INCOMPLETE. DO NOT ENERGIZE. Cell protection FETs, fuse and reverse-polarity stage not wired or qualified."
+		(exclude_from_sim no)
+		(at 12.7 15.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f81c5c91-d7f6-4c46-be02-8abef4dcd85d")
+	)
+	(symbol
+		(lib_id "Battery_Management:BQ297xy")
+		(at 124.46 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "16211a3a-d997-4946-abe9-ea6a2a529f3b")
+		(property "Reference" "U10"
+			(at 118.11 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BQ29700DSER"
+			(at 129.54 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SON:WSON-6_1.5x1.5mm_P0.5mm"
+			(at 124.46 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/bq2970.pdf"
+			(at 118.11 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Voltage and Current Protection for Single-Cell Li-Ion and Li-Polymer Batteries"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BQ29700DSER"
+			(at 124.46 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a58a56a6-f5ab-43cf-a432-e75acd4b6677")
+		)
+		(pin "2"
+			(uuid "73e9f538-adf8-4ad1-a39b-d310f4ca1366")
+		)
+		(pin "3"
+			(uuid "290d08c5-c84f-4980-b072-6a3d650683b7")
+		)
+		(pin "4"
+			(uuid "6e1f1cb8-96d2-4910-8caa-3d5fb5212a93")
+		)
+		(pin "5"
+			(uuid "66df8f09-2988-4dbb-8be8-fdbf0f95bab9")
+		)
+		(pin "6"
+			(uuid "1d6d7ecd-05b3-49bf-942a-6b2cd3da478d")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/fab162ab-bbe2-435d-9608-38a3f2c43188"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 100.33 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b38623e-6b42-4439-9945-312c7ae46bab")
+		(property "Reference" "R1"
+			(at 100.33 81.915 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R 1%"
+			(at 100.33 88.265 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 100.33 86.868 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 100.33 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 100.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 100.33 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e5b4732-4e14-4d66-9287-d3dacb83fee3")
+		)
+		(pin "2"
+			(uuid "76c07ab6-667e-48e1-ac88-7350c6ae5740")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/fab162ab-bbe2-435d-9608-38a3f2c43188"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 100.33 107.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dcb31644-5f0b-4613-adb1-da40a14e5a5c")
+		(property "Reference" "R2"
+			(at 100.33 104.775 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2k 1%"
+			(at 100.33 111.125 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 100.33 106.172 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 100.33 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 100.33 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-072K2L"
+			(at 100.33 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b48561a-f6b8-49bb-b2c8-4488623a5e5a")
+		)
+		(pin "2"
+			(uuid "f2fe62ec-77d8-4458-90c2-e1d5cf5288e7")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/fab162ab-bbe2-435d-9608-38a3f2c43188"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 124.46 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ae26796-5cec-4115-94fd-95515591f8b8")
+		(property "Reference" "C1"
+			(at 123.825 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 50V X7R"
+			(at 123.825 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 123.4948 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 124.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 124.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10B104KB8NNNC"
+			(at 124.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac615d2b-913c-4354-beb3-160d1ca0dcf6")
+		)
+		(pin "2"
+			(uuid "379ef18f-1661-455f-a3b9-1948a86acd09")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/fab162ab-bbe2-435d-9608-38a3f2c43188"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "P13 fuse must be at cell positive terminal; reverse insertion blocking and FET protection are not yet implemented."
+		(exclude_from_sim no)
+		(at 49.53 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21532c19-9912-4b7c-84ed-3c82755b21fd")
+	)
+	(text "DOUT gate resistor returns to VSS; COUT gate resistor returns to PACK minus. Both FETs and their gate resistors are missing."
+		(exclude_from_sim no)
+		(at 49.53 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec6a6e98-e1bc-4171-9f7e-14d85c8b9ff8")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 151.13 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e77e7309-0b90-4aa5-baaf-c9360291868c")
+		(property "Reference" "R3"
+			(at 151.13 102.235 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5M 1%"
+			(at 151.13 108.585 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 151.13 107.188 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 151.13 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "923b6738-fb1e-4389-8239-b8d106a5d059")
+		)
+		(pin "2"
+			(uuid "9ccc1308-efa9-4f17-8077-0715085fba03")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/fab162ab-bbe2-435d-9608-38a3f2c43188"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 151.13 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89bf3914-55ed-423f-abfd-0d043f0bad0b")
+		(property "Reference" "R4"
+			(at 151.13 81.915 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5M 1%"
+			(at 151.13 88.265 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 151.13 86.868 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 151.13 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d52fc1f-ca0d-40aa-b6ad-7d09214d07c2")
+		)
+		(pin "2"
+			(uuid "20689e4e-a969-4666-882d-94f15101eb05")
+		)
+		(instances
+			(project "solar-lorawan-sensor-board"
+				(path "/752c2adb-b55b-46e3-87f7-73e5cea8b401/fab162ab-bbe2-435d-9608-38a3f2c43188"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "PROVISIONAL: FETs, reverse blocking and terminal fuse missing. DO NOT ENERGIZE."
+		(exclude_from_sim no)
+		(at 49.53 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7d2a644-000d-4f5d-88b6-b1dfc9c98832")
+	)
+	(wire
+		(pts (xy 96.52 85.09) (xy 93.98 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f5b12b-5601-40b1-ab56-bc2b78a98b35")
+	)
+	(global_label "CELL_POS_FUSED_UNWIRED"
+		(shape passive)
+		(at 93.98 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "770940c1-0e3e-4a9c-9b73-63dd129647fe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 147.32 85.09) (xy 135.89 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45a3ff85-ce9a-4c80-b605-0282f9130f1e")
+	)
+	(wire
+		(pts (xy 135.89 85.09) (xy 134.62 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9460f6b8-4289-43e3-8a01-7ef41ad7d944")
+	)
+	(wire
+		(pts (xy 135.89 85.09) (xy 135.89 82.55))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b628108-0f12-4494-a27e-dd964ac3eeb8")
+	)
+	(global_label "CHARGE_GATE_UNWIRED"
+		(shape output)
+		(at 135.89 82.55 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1e8e862-9b29-499c-bea0-21c124311e20")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 135.89 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 147.32 105.41) (xy 144.78 105.41))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af4191df-ee70-4551-ae9d-ae24cde9cbc1")
+	)
+	(wire
+		(pts (xy 144.78 105.41) (xy 144.78 90.17))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eba5d4a-3b52-42ed-bb03-f7aef611c72e")
+	)
+	(wire
+		(pts (xy 144.78 90.17) (xy 134.62 90.17))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b60a0c16-b194-4ea8-9387-57d97e932ccb")
+	)
+	(global_label "DISCHARGE_GATE_UNWIRED"
+		(shape output)
+		(at 140.97 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "704f61c7-cf48-48d2-bd57-10385691a06a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 140.97 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 96.52 107.95) (xy 93.98 107.95))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d29a760d-b6be-4ef3-8906-6f7abe197767")
+	)
+	(global_label "PACK_NEG"
+		(shape passive)
+		(at 93.98 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c60b4ea0-4e96-411e-bc42-22b35ada3d06")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 154.94 85.09) (xy 157.48 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44e750d8-cf96-48e8-8559-784dbcc36160")
+	)
+	(global_label "PACK_NEG"
+		(shape passive)
+		(at 157.48 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b22b1bd7-86d2-483e-86b9-eba11afb4bd8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 157.48 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 114.3 90.17) (xy 105.41 90.17))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b228d889-5226-41ae-bd3b-07ae686b1599")
+	)
+	(wire
+		(pts (xy 105.41 90.17) (xy 105.41 107.95))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae4fa974-bc0d-4636-955f-e1bbf95ea6b6")
+	)
+	(wire
+		(pts (xy 105.41 107.95) (xy 104.14 107.95))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e756d9de-1424-43d5-88e9-ccc4cb767089")
+	)
+	(label "PROTECTOR_VMINUS"
+		(at 105.41 105.41 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe05fb5d-33ac-4348-9b1f-ba0f8e694290")
+	)
+	(wire
+		(pts (xy 124.46 105.41) (xy 124.46 97.79))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd37bb93-911c-49a7-8ceb-41dfafc6230f")
+	)
+	(wire
+		(pts (xy 124.46 97.79) (xy 124.46 95.25))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f093b246-6054-400b-85cf-62c9596e12be")
+	)
+	(wire
+		(pts (xy 154.94 105.41) (xy 156.21 105.41))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde872c6-93fd-497c-ab59-a1ba9a7293a1")
+	)
+	(wire
+		(pts (xy 156.21 105.41) (xy 156.21 97.79))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f238cd4-43e4-4252-a238-f34509f40a37")
+	)
+	(wire
+		(pts (xy 156.21 97.79) (xy 124.46 97.79))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34fdce22-d889-4320-b73d-fbe4a401ea37")
+	)
+	(global_label "CELL_NEG"
+		(shape bidirectional)
+		(at 146.05 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "32947a05-639a-4b71-b759-23a3a08705b9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.05 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 114.3 85.09) (xy 113.03 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebd4a8a7-f001-43dd-b850-d2265e49f9ad")
+	)
+	(wire
+		(pts (xy 113.03 85.09) (xy 105.41 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4d2fef2-a6b1-4dc4-a92e-e9b7b8bcf298")
+	)
+	(wire
+		(pts (xy 124.46 113.03) (xy 124.46 114.3))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bf43402-ef2c-4a13-8847-0df9d6f52e5a")
+	)
+	(wire
+		(pts (xy 124.46 114.3) (xy 113.03 114.3))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca5a42ba-bc5b-4d87-9ad1-29e1b3411c60")
+	)
+	(wire
+		(pts (xy 113.03 114.3) (xy 113.03 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b53f387-ebb5-4c8a-bfab-1ff9ffbe771b")
+	)
+	(wire
+		(pts (xy 105.41 85.09) (xy 104.14 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bd43d59-e401-4793-b56d-90b30bb62f5b")
+	)
+	(wire
+		(pts (xy 105.41 85.09) (xy 105.41 82.55))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1e09767-b6f4-41a8-b573-c67848173927")
+	)
+	(label "PROTECTOR_BAT_FILTER"
+		(at 105.41 82.55 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2248c252-6d02-4be7-88e3-2b7020715656")
+	)
+	(junction
+		(at 105.41 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83966cca-b498-482d-b553-3b57fee59f4e")
+	)
+	(junction
+		(at 113.03 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f48fdaca-d052-42d9-8c36-2b3ff716de7f")
+	)
+	(junction
+		(at 124.46 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c76a190-4e08-4dcd-8f74-3cf3c6d09f6d")
+	)
+	(junction
+		(at 135.89 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d43d89f1-191a-47c1-8255-0ea96dc521e6")
+	)
+	(text_box "PROVISIONAL - DO NOT ENERGIZE\nP10 and two correctly oriented back to back FETs must protect both charge and discharge paths. R3 and R4 must return each gate to its actual FET source, not assumed drain or pack nodes; the FETs are not placed. TI BQ2970 Rev I pp 19-20. Terminal fuse and reverse insertion protection remain unverified."
+		(exclude_from_sim no)
+		(at 180.34 35.56 0)
+		(size 95.25 41.91)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "428c8d18-f412-4bff-a4c9-103433d16767")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

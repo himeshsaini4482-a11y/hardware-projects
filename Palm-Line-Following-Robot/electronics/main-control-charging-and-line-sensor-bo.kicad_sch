@@ -1,0 +1,954 @@
+(kicad_sch
+	(version 20260306)
+	(generator "forge")
+	(generator_version "10.0")
+	(uuid "01853233-5de2-4e4a-9f60-ec62957d1952")
+	(paper "A4")
+	(title_block
+		(title "P1 Main control, charging and line-sensor board")
+		(date "2026-11-29")
+	)
+	(lib_symbols)
+	(text_box "B1 Protected single-cell battery input\nReceive power from the candidate protected Li-ion pack, off board.\npower in, 0 mA\nP34 Candidate active-high battery-load disconnect switch (TPS22912CYZVR)"
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(size 55.88 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c54af813-9540-4d3b-9bc1-bd8e5448b7b4")
+	)
+	(text_box "B2 USB-C 5 V power input and ESD protection\nAccept 5 V charging input with Type-C sink configuration and connector protection.\npower in, 0 mA\nP25 USB-C power receptacle candidate (TYPE-C-31-M-12)\nP33 USB VBUS ESD clamp candidate (TPD1E10B06DYAR)"
+		(exclude_from_sim no)
+		(at 25.4 60.96 0)
+		(size 55.88 25.4)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "dd920592-2792-417f-960c-ba03f87dd706")
+	)
+	(text_box "B4 Battery-derived regulated logic supply\nRegulate logic through the full cell voltage range; estimated input draw.\nV1 3.7 V, 130 mA\nP21 3.3 V buck-boost regulator candidate (TPS63031DSKR)"
+		(exclude_from_sim no)
+		(at 101.6 30.48 0)
+		(size 55.88 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "41c88128-8453-4967-931f-016371edc800")
+	)
+	(text_box "B3 Single-cell charging and power-path control\nCharge and protect a single lithium-ion cell; power-path choice subject to engineering.\nV2 5 V, 350 mA\nP20 Power-path Li-ion charger candidate (BQ24072RGTR)"
+		(exclude_from_sim no)
+		(at 177.8 30.48 0)
+		(size 55.88 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "1d94e115-fbf2-4f87-a920-2abc64a55ff1")
+	)
+	(text_box "B5 Dual motor driver and motor loads\nDrive two off-board geared DC motors; combined 6 V stall rating is 720 mA as a preliminary envelope.\nV1 3.7 V, 740 mA\nP22 Dual H-bridge motor driver candidate (DRV8833PWPR)"
+		(exclude_from_sim no)
+		(at 177.8 60.96 0)
+		(size 55.88 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5e4a5ace-3f7f-4af7-bafe-b32c9d4baecc")
+	)
+	(text_box "B6 Line-following controller\nRead reflectance array and control two motor channels.\nV3 3.3 V, 50 mA\nP23 Line-following microcontroller candidate (MSP430G2553IPW28R)"
+		(exclude_from_sim no)
+		(at 177.8 91.44 0)
+		(size 55.88 22.86)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b962c2a0-96fe-46b0-a5ba-d6c6ae3465b4")
+	)
+	(text_box "B7 Downward reflectance sensor array\nSense black line on white surface.\nV3 3.3 V, 50 mA\nP24 Downward optical sensors candidate (TCRT5000)\nP26 Reflectance emitter current-limit resistor (0603WAF3300T5E)\nP27 Second downward optical sensor (TCRT5000)\nP28 Third downward optical sensor (TCRT5000)\nP29 Fourth downward optical sensor (TCRT5000)\nP30 Second sensor emitter resistor (0603WAF3300T5E)\nP31 Third sensor emitter resistor (0603WAF3300T5E)\nP32 Fourth sensor emitter resistor (0603WAF3300T5E)"
+		(exclude_from_sim no)
+		(at 177.8 121.92 0)
+		(size 55.88 40.64)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ed6368e7-b189-41f6-862a-b469d415621f")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 101.6 40.64))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "49f1d548-8459-45d8-a8e3-a2ad9530e8d3")
+	)
+	(text "V1 3.7 V"
+		(exclude_from_sim no)
+		(at 91.44 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd391f3e-b52d-412c-af71-c94c7807906b")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 177.8 71.12))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c8315bd3-1c40-4f2d-b6c1-d2c55bf9ea43")
+	)
+	(text "V1 3.7 V"
+		(exclude_from_sim no)
+		(at 129.54 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "608131a4-e57c-4303-aec5-e81fd81d1c15")
+	)
+	(polyline
+		(pts (xy 81.28 71.12) (xy 177.8 40.64))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "290d88d3-bafa-4f06-8190-0cef24b9840d")
+	)
+	(text "V2 5 V"
+		(exclude_from_sim no)
+		(at 129.54 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9773d720-41c5-4b56-bcd7-38f4ecf02a7a")
+	)
+	(polyline
+		(pts (xy 157.48 40.64) (xy 177.8 101.6))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "97babc72-ef53-4d53-b6c4-c50dbaa56c08")
+	)
+	(text "V3 3.3 V"
+		(exclude_from_sim no)
+		(at 167.64 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62730eac-c532-426f-b87f-2fe8e457faa1")
+	)
+	(polyline
+		(pts (xy 157.48 40.64) (xy 177.8 132.08))
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cbf60256-c7f8-48ba-8a75-ea3c88a09d24")
+	)
+	(text "V3 3.3 V"
+		(exclude_from_sim no)
+		(at 167.64 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60847494-e613-4656-b78f-0deefd59b871")
+	)
+	(polyline
+		(pts (xy 81.28 71.12) (xy 177.8 40.64))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5fc36766-6b12-4cdd-ac26-c11df587af1e")
+	)
+	(text "USB-C 5 V power"
+		(exclude_from_sim no)
+		(at 129.54 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9eee0910-86ce-4faf-9881-62863a2c29c0")
+	)
+	(polyline
+		(pts (xy 233.68 40.64) (xy 25.4 40.64))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d4fec6f7-1e62-4e25-a2c6-04829d8174ca")
+	)
+	(text "Single-cell charge path; topology must be engineered"
+		(exclude_from_sim no)
+		(at 129.54 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5f3bfea-04ab-4242-a4ee-7bbb89b9281e")
+	)
+	(polyline
+		(pts (xy 233.68 132.08) (xy 177.8 101.6))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b4373246-2a8e-4185-a126-b970fe978029")
+	)
+	(text "Reflectance sensor readings"
+		(exclude_from_sim no)
+		(at 205.74 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a112628-977c-4ba5-8e70-040efd89bb9f")
+	)
+	(polyline
+		(pts (xy 233.68 101.6) (xy 177.8 71.12))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "426a51ab-5809-4e70-8437-21829c3006f5")
+	)
+	(text "Two motor control channels"
+		(exclude_from_sim no)
+		(at 205.74 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cdcf059f-e3fe-4c68-a8f5-09959f185e86")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 177.8 71.12))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "88bb1610-126a-4af1-80c4-604b33afc701")
+	)
+	(text "Battery supply to motor driver"
+		(exclude_from_sim no)
+		(at 129.54 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8fb62d77-0c1e-4d74-802a-c332a516a55a")
+	)
+	(polyline
+		(pts (xy 81.28 40.64) (xy 101.6 40.64))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a4273036-00ac-4348-9630-b772a782553b")
+	)
+	(text "Battery supply to logic regulator"
+		(exclude_from_sim no)
+		(at 91.44 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4cdbb182-dc72-4e2b-9bd5-30791ee1f5d9")
+	)
+	(polyline
+		(pts (xy 157.48 40.64) (xy 177.8 101.6))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a983ee0c-4d49-4296-8614-88a4caa6bd02")
+	)
+	(text "3.3 V regulated supply"
+		(exclude_from_sim no)
+		(at 167.64 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f95859c9-bb1b-4738-8457-da76c2ee8e99")
+	)
+	(polyline
+		(pts (xy 157.48 40.64) (xy 177.8 132.08))
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c3b63a19-2d10-4236-a023-acbfb285e198")
+	)
+	(text "3.3 V regulated supply"
+		(exclude_from_sim no)
+		(at 167.64 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6178489-5e20-45e4-8258-635ec42749cf")
+	)
+	(table
+		(column_count 5)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 12.7 10.16 12.7 17.78 20.32)
+		(row_heights 5.08 5.08 5.08 5.08)
+		(uuid "c86ba0c8-f0b5-41cc-afb7-b4d393b19901")
+		(cells
+			(table_cell "Rail"
+				(exclude_from_sim no)
+				(at 187.96 175.26 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "83afd05b-c9de-4bb0-8f23-2553476cc541")
+			)
+			(table_cell "V"
+				(exclude_from_sim no)
+				(at 200.66 175.26 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "064e2630-a3fc-4971-98ae-3dd6c57831e6")
+			)
+			(table_cell "From"
+				(exclude_from_sim no)
+				(at 210.82 175.26 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "206decac-079f-4cf6-99ed-45351db6c5fb")
+			)
+			(table_cell "Load mA"
+				(exclude_from_sim no)
+				(at 223.52 175.26 0)
+				(size 17.78 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "734e6925-7353-4d96-b77f-ac2dc43344d8")
+			)
+			(table_cell "Can give mA"
+				(exclude_from_sim no)
+				(at 241.3 175.26 0)
+				(size 20.32 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "09c3fac7-68e9-438c-8b5d-359da5c10e74")
+			)
+			(table_cell "V1"
+				(exclude_from_sim no)
+				(at 187.96 180.34 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "d0270966-9987-4264-9371-e8bc29629c09")
+			)
+			(table_cell "3.7"
+				(exclude_from_sim no)
+				(at 200.66 180.34 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "1365a74b-148f-4e06-afff-de4bc68b4ee6")
+			)
+			(table_cell "B1"
+				(exclude_from_sim no)
+				(at 210.82 180.34 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "0b2800c3-b06a-4b70-a77d-62b8364cfa53")
+			)
+			(table_cell "870"
+				(exclude_from_sim no)
+				(at 223.52 180.34 0)
+				(size 17.78 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "7d55d512-9b92-45bb-9542-90b3b72f5eb4")
+			)
+			(table_cell "1200"
+				(exclude_from_sim no)
+				(at 241.3 180.34 0)
+				(size 20.32 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6ef78e52-056e-4841-8a5c-6fcf77ae6159")
+			)
+			(table_cell "V2"
+				(exclude_from_sim no)
+				(at 187.96 185.42 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b04d8c10-cc47-4570-a3dd-ea479cd7406a")
+			)
+			(table_cell "5"
+				(exclude_from_sim no)
+				(at 200.66 185.42 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2b2f93a9-12b0-4941-9a42-88691ec226fd")
+			)
+			(table_cell "B2"
+				(exclude_from_sim no)
+				(at 210.82 185.42 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a6c9de0f-df80-4480-b790-bdec72a008f8")
+			)
+			(table_cell "350"
+				(exclude_from_sim no)
+				(at 223.52 185.42 0)
+				(size 17.78 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "dd2199cc-8fa1-41c0-8379-0cfc71445307")
+			)
+			(table_cell "500"
+				(exclude_from_sim no)
+				(at 241.3 185.42 0)
+				(size 20.32 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "d9d55690-a19e-4d54-a2d1-c728cc44e259")
+			)
+			(table_cell "V3"
+				(exclude_from_sim no)
+				(at 187.96 190.5 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "e9335de8-71a5-47eb-9235-a4b8d7f24cc9")
+			)
+			(table_cell "3.3"
+				(exclude_from_sim no)
+				(at 200.66 190.5 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5f781b17-186c-4b77-b007-6a1802e695f2")
+			)
+			(table_cell "B4"
+				(exclude_from_sim no)
+				(at 210.82 190.5 0)
+				(size 12.7 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a8c99236-1524-43bd-847a-4051dc61db4f")
+			)
+			(table_cell "100"
+				(exclude_from_sim no)
+				(at 223.52 190.5 0)
+				(size 17.78 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6cce6383-773f-4791-bd35-ff5ad9e7482c")
+			)
+			(table_cell "180"
+				(exclude_from_sim no)
+				(at 241.3 190.5 0)
+				(size 20.32 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5e47e5e4-71f0-4c60-a1b8-5d1de731d79c")
+			)
+		)
+	)
+	(text "P1 Main control, charging and line-sensor board: block diagram (Forge's concept drawing; each circuit is drawn in its block's region)"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1014edbf-feb0-4dad-831a-9f73bc4e1286")
+	)
+	(sheet
+		(at 15.24 190.5)
+		(size 31.75 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "53a84dc3-6b77-46a2-8f1b-000445b139ff")
+		(property "Sheetname" "power_draft"
+			(at 15.24 189.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_draft.kicad_sch"
+			(at 15.24 205.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-control-charging-and-line-sensor-bo"
+				(path "/01853233-5de2-4e4a-9f60-ec62957d1952"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 49.53 190.5)
+		(size 35.56 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a8a82d7e-a4a7-49f3-8f86-5f611266a734")
+		(property "Sheetname" "logic_drive_draft"
+			(at 49.53 189.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "logic_drive_draft.kicad_sch"
+			(at 49.53 205.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-control-charging-and-line-sensor-bo"
+				(path "/01853233-5de2-4e4a-9f60-ec62957d1952"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 90.17 190.5)
+		(size 38.1 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "60aa2ce2-6d0b-4897-9d32-62bec9b86904")
+		(property "Sheetname" "sensor_fit_draft"
+			(at 90.17 189.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensor_fit_draft.kicad_sch"
+			(at 90.17 205.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-control-charging-and-line-sensor-bo"
+				(path "/01853233-5de2-4e4a-9f60-ec62957d1952"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

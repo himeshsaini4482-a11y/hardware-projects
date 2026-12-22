@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "robot_parts") (type "KiCad") (uri "${KIPRJMOD}/robot_parts.pretty") (options "") (descr ""))
+)

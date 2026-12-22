@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<!-- PROVISIONAL: primitive-based model, not exported from CAD. Motor dynamics and ramp capability are not modelled. -->
+<robot name="indoor_diffbot">
+  <material name="blue"><color rgba="0.15 0.35 0.7 1"/></material>
+  <material name="black"><color rgba="0.08 0.08 0.08 1"/></material>
+  <material name="silver"><color rgba="0.65 0.65 0.65 1"/></material>
+  <material name="green"><color rgba="0.12 0.5 0.2 1"/></material>
+  <material name="orange"><color rgba="0.85 0.45 0.1 0.8"/></material>
+  <!-- base origin is midway between the wheel centers, 21.5 mm above ground -->
+  <link name="base_link">
+    <inertial><origin xyz="0 0 -0.0099"/><mass value="0.13"/><inertia ixx="0.00022787" ixy="0" ixz="0" iyy="0.00027743" iyz="0" izz="0.0005057"/></inertial>
+    <visual><origin xyz="0 0 -0.0099"/><geometry><box size="0.16 0.145 0.003"/></geometry><material name="blue"/></visual>
+    <collision><origin xyz="0 0 -0.0099"/><geometry><box size="0.16 0.145 0.003"/></geometry></collision>
+  </link>
+  <link name="left_wheel">
+    <inertial><origin rpy="1.57079632679 0 0"/><mass value="0.02"/><inertia ixx="0.00000291375" ixy="0" ixz="0" iyy="0.00000291375" iyz="0" izz="0.0000046225"/></inertial>
+    <visual><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius="0.0215" length="0.019"/></geometry><material name="black"/></visual>
+    <!-- Narrow rolling collision proxy places the contact near the wheel centerline; visual tire remains 19 mm wide. Not valid for detailed tire or obstacle interaction. -->
+    <collision><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius="0.0215" length="0.002"/></geometry></collision>
+  </link>
+  <joint name="left_wheel_joint" type="continuous"><parent link="base_link"/><child link="left_wheel"/><origin xyz="0 0.08 0"/><axis xyz="0 1 0"/><limit effort="0.025" velocity="35"/></joint>
+  <link name="right_wheel">
+    <inertial><origin rpy="1.57079632679 0 0"/><mass value="0.02"/><inertia ixx="0.00000291375" ixy="0" ixz="0" iyy="0.00000291375" iyz="0" izz="0.0000046225"/></inertial>
+    <visual><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius="0.0215" length="0.019"/></geometry><material name="black"/></visual>
+    <!-- Narrow rolling collision proxy places the contact near the wheel centerline; visual tire remains 19 mm wide. Not valid for detailed tire or obstacle interaction. -->
+    <collision><origin rpy="1.57079632679 0 0"/><geometry><cylinder radius="0.0215" length="0.002"/></geometry></collision>
+  </link>
+  <joint name="right_wheel_joint" type="continuous"><parent link="base_link"/><child link="right_wheel"/><origin xyz="0 -0.08 0"/><axis xyz="0 1 0"/><limit effort="0.025" velocity="35"/></joint>
+  <!-- Fixed ball with low-friction contact approximates the caster; not a rolling-ball joint. -->
+  <link name="caster_ball"><inertial><mass value="0.002"/><inertia ixx="0.00000001815" ixy="0" ixz="0" iyy="0.00000001815" iyz="0" izz="0.00000001815"/></inertial><visual><geometry><sphere radius="0.0047625"/></geometry><material name="silver"/></visual><collision><geometry><sphere radius="0.0047625"/></geometry></collision></link>
+  <joint name="caster_fixed" type="fixed"><parent link="base_link"/><child link="caster_ball"/><origin xyz="-0.06 0 -0.0167375"/></joint>
+  <link name="payload_deck"><inertial><mass value="0.08"/><inertia ixx="0.00009611" ixy="0" ixz="0" iyy="0.00011277" iyz="0" izz="0.00020867"/></inertial><visual><geometry><box size="0.13 0.12 0.004"/></geometry><material name="blue"/></visual><collision><geometry><box size="0.13 0.12 0.004"/></geometry></collision></link>
+  <joint name="deck_fixed" type="fixed"><parent link="base_link"/><child link="payload_deck"/><origin xyz="-0.02 0 0.0485"/></joint>
+  <link name="payload"><inertial><mass value="0.3"/><inertia ixx="0.0001625" ixy="0" ixz="0" iyy="0.0001625" iyz="0" izz="0.00032"/></inertial><visual><geometry><box size="0.08 0.08 0.01"/></geometry><material name="orange"/></visual><collision><geometry><box size="0.08 0.08 0.01"/></geometry></collision></link>
+  <joint name="payload_fixed" type="fixed"><parent link="payload_deck"/><child link="payload"/><origin xyz="0 0 0.007"/></joint>
+  <link name="battery"><inertial><mass value="0.12"/><inertia ixx="0.00002005" ixy="0" ixz="0" iyy="0.00005668" iyz="0" izz="0.00006705"/></inertial><visual><geometry><box size="0.072 0.039 0.022"/></geometry><material name="black"/></visual><collision><geometry><box size="0.072 0.039 0.022"/></geometry></collision></link>
+  <joint name="battery_fixed" type="fixed"><parent link="base_link"/><child link="battery"/><origin xyz="-0.032 -0.0015 0.0026"/></joint>
+  <link name="controller_board"><inertial><mass value="0.05"/><inertia ixx="0.00000961" ixy="0" ixz="0" iyy="0.00001261" iyz="0" izz="0.00002220"/></inertial><visual><geometry><box size="0.055 0.048 0.0016"/></geometry><material name="green"/></visual><collision><geometry><box size="0.055 0.048 0.0016"/></geometry></collision></link>
+  <joint name="board_fixed" type="fixed"><parent link="base_link"/><child link="controller_board"/><origin xyz="0.0375 -0.001 0.0163"/></joint>
+  <link name="left_motor"><inertial><mass value="0.01"/><inertia ixx="0.0000006295" ixy="0" ixz="0" iyy="0.0000002033" iyz="0" izz="0.0000006661"/></inertial><visual><geometry><box size="0.012 0.0256 0.010"/></geometry><material name="silver"/></visual></link>
+  <joint name="left_motor_fixed" type="fixed"><parent link="base_link"/><child link="left_motor"/><origin xyz="0 0.055 0"/></joint>
+  <link name="right_motor"><inertial><mass value="0.01"/><inertia ixx="0.0000006295" ixy="0" ixz="0" iyy="0.0000002033" iyz="0" izz="0.0000006661"/></inertial><visual><geometry><box size="0.012 0.0256 0.010"/></geometry><material name="silver"/></visual></link>
+  <joint name="right_motor_fixed" type="fixed"><parent link="base_link"/><child link="right_motor"/><origin xyz="0 -0.055 0"/></joint>
+  <gazebo reference="caster_ball"><mu1>0.001</mu1><mu2>0.001</mu2></gazebo>
+  <gazebo>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive"><left_joint>left_wheel_joint</left_joint><right_joint>right_wheel_joint</right_joint><wheel_separation>0.16</wheel_separation><wheel_radius>0.0215</wheel_radius><topic>cmd_vel</topic><odom_topic>odom</odom_topic><tf_topic>tf</tf_topic><frame_id>odom</frame_id><child_frame_id>base_link</child_frame_id><odom_publish_frequency>30</odom_publish_frequency><max_linear_acceleration>0.5</max_linear_acceleration></plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher"><topic>joint_states</topic></plugin>
+  </gazebo>
+</robot>
